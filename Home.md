@@ -5,7 +5,7 @@
 > Good programmers write code that humans can understand.
 
 ## So I will update this wiki to organize myself while learning the following: 
-### Python 
+### [Python](https://github.com/CS2613-FA2021/journal-entries-mridulsharma2002/wiki/Python)
 ### JavaScript
 ### Racket
 ### Matlab/Octave
