@@ -76,6 +76,7 @@ b = 'lo'
 c = a+b
 print(c)
 print(c*4)
+````
 Output: Hello
 
 ### Example: `*` is used to repeat the `c` string 4 times. 
