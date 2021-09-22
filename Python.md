@@ -1,6 +1,6 @@
 This is the Wiki for Python where I'll be adding code and information as I learn it. 
 
-# Expressions, Statements, Variables
+# Syntax and Semantics 
 ## Variables 
 A variable refers to a value. The value could be a letter, object, number, or anything. Learning how to manipulate variables in your code is the essential foundation pillar to learning any coding language.
 
@@ -24,6 +24,7 @@ number = 10
 | `45num` | Invalid Syntax (Starts with a number)|
 | `num#$` | Invalid Syntax (Includes a illegal character '#' and '$') |
 | `finally`| Invalid Syntax (Uses one a Python's keywords) |
+| `num test`| Invalid Syntax (variable name should not that any spaces, use `_`) |
 
 ## Expressions
 
@@ -86,14 +87,48 @@ print(c*4)
 ````
 Output: HelloHelloHelloHello
 
-# Compiling and Running
-# Formatting Output
-# File I/O
-# Conditionals
-# Looping
-# Anonymous Functions
-# Lists, Dictionaries, Tuples
-# Comprehensions
-# Modules
-# Object-Oriented Programming
-# Unit Testing with pytest
+## Comments
+Using comments when writing code not allows you or any user to understand the logic behind the code. To write comments you must include a `#` before.
+
+### Example: A comment about the code.
+````python
+# Assigning numeric value to variable 'num'
+num = 23
+````
+
+# Data Structures and Libraries
+
+
+## Math
+Just like java, you can use the built in functions to execute math problems in python. See the following examples for further clarification. To see all the different functions you can visit the [Python library](https://docs.python.org/3/library/).
+
+````python
+# Taking the log with base 10 of 20.
+log_test = math.log(20)
+
+# Taking the cos of 45
+num = 45
+cos_test = math.cos(num)
+
+# If you'd like to use pi use:
+real_pi = math.pi
+````
+
+## Methods
+After defining your variables to start using them you need to implement methods in your code. You can call methods to repeat an action as many times as you'd like. To start your method, type `def` followed by the method name, parameters, and finally a `:`. When using your method, you don't put the `:` at the end. Then, you simply write the method name and fill in the parameters with appropriate values (if needed). Also, just like java the variables you define or in the method or parameters and local and cannot be used out the method block. 
+
+### Example: Making a method that prints out whatever is in the parameters three times. 
+````python
+def print_thrice(var):
+print(var)
+print(var)
+print(var)
+
+print_thrice('Hello World')
+````
+### Output: 
+````python
+Hello World
+Hello World
+Hello World
+````
