@@ -132,3 +132,36 @@ Hello World
 Hello World
 Hello World
 ````
+
+
+
+# Under the hood 
+
+Unlike java, you don't need to compile your code every time you want to run it. There are two ways to test code in python. 
+
+## Interactive Mode
+The first way is called interactive mode which can be accessed straight through the terminal window. The steps are as follows:
+1. Open command prompt
+2. Type in python3
+3. After the `>>>` type in the code you wish to see the output of.
+4. At the end, type `exit()` to exit from the interactive mode. 
+
+Things to note: This mode is helpful when working with small blocks of code and to quickly see if the code gives the desired output. 
+
+## Traditional Mode
+The second way is after writing the code in any software and saving it as a python file. For that just add ".py" after the name of the file. Then in the terminal window type "python3 ", and the name of your file including the ".py"
+
+### Example: The following is a block of code saved as test.py.
+
+````python
+word = 'hello world'
+print(word)
+`````
+### Input:
+````` command prompt
+python3 test.py
+`````
+### Output:
+````` command prompt
+hello world
+`````
