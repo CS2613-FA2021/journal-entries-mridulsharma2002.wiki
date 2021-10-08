@@ -1,10 +1,97 @@
+## Variables
+
+To create a variable you must use `let` followed by the variable name (case sensitive) and then a `;`. You can assign a value to it using `=` after the variable name and before the `;`. You can assign multiple variables using a comma to separate them. To make a constant variable that once assigned a value, can't change (like `final` in java), use `const` before defining the variable.
+### Example: Creating a variable named num, assigning it a value of 10 and a constant variable named word and assigning it the text "Hello". Trying to change it will return an error. 
+
+````js
+let num = 10, const word = "Hello";
+````
+
+## Output
+To see what value a variable is assigned to, use the `alert()` method and in the parenthesis the name of the variable in question. To print values, text, or the returned items from a method, use the `console.log()` method. To print multiple values in one line, use the `+` operator between each value.
+
+### Example: Displaying the value of num using alert. Also, printing out "Hello world! " with the num variable.
+````js
+let num = 10;
+alert(num);
+console.log("Hello world! " + num);
+````
+Output:
+````
+10
+Hello world! 10
+````
+
+## Methods 
+To write a method you start off with the name and the parameters enclosed in `()` and the content of the method is in `{}`. The variables in the parameters are local and can only be used in the method. To refer to a constructor variable in a method, use the `self.`"variable name" function. 
+
+### Example: A method called getName that takes a name as a parameter and returns it as well as a last name which would be found in the constructor.
+````js
+getName(name){
+ alert("Name: " + name + " " + this.lastName);
+}
+````
+
+## Class
+
+To write code in a class, you need to define the class and constructor with the correct syntax. Use the `class` keyword and then the name of the class. All the contents of the class must be between `{}`. Each class should have a constructor and inside the constructor, you need to define all the values that need to be initialized for each object made using that constructor. After defining the name of the constructor and parameters, the contents of the constructor must be between `{}`. You must assign the variable name using `self` and `;` as shown in the example below. 
+### Example: Creating a class named Hello and the constructor takes a name and stores it under the name variable. It has a sayHi method that uses the name variable and prints "Hello " and the name. 
+````js
+class Hello{
+ constructor(name){
+  this.name = name;
+ }
+ 
+ sayHi(){
+  return('Hello ' + this.name);
+ }
+}
+
+test = new Hello("Mridul");
+alert(test.sayHi());
+````
+Output:
+````
+Hello Mridul
+````
+To use inheritance correctly, in the child class after the class's name, use the `extends` keyword and then the name of the parent class. If you want to use the same parameters as the parent class, use the `super` keyword, and in parenthesis add a comma-separated list of variables which should also be defined in the child class constructor. If there are new variables that need to be in the constructor then add them as you would normally. To use a method from the parent class simply call it but if you make a new method with the same name, it will override the previous one.  
+
+### Example: A child class Bye which extends from the Hello class above. It overrides the sayHi method and prints "Bye " and the name.
+
+````js
+class Bye extends Hello{
+ constructor(name){
+  super(name);
+ }
+ 
+ sayHi(){
+  alert("Bye " + this.name);
+ }
+}
+test = new Bye("Helen");
+test.sayHi();
+````
+Output:
+````
+Bye Helen
+````
+
+## Objects
+
+To create a new object you start off by naming the object, putting it equal to (`=`), `new` keyword, the class name, and then adding appropriate parameters. You can also change the values of the object by putting them equal to the new value.
+
+### Example: Creating a Hello object called changer using the class above and then changing the value to "Not Mridul".
+````js
+changer = new Hello("Mridul");
+changer.name = "Not Mridul";
+````
+
+
+
+
 # Syntax and semantics
 
-
-
 # Data Structures and Libraries
-
-
 
 # Supported Paradigms
 
@@ -14,3 +101,6 @@
 
 References:
 https://www.w3schools.com/js/default.asp
+https://javascript.info/variables
+https://javascript.info/class
+https://javascript.info/class-inheritance
