@@ -32,6 +32,29 @@ getName(name){
 }
 ````
 
+While writing code I found it is very helpful to use the `split("")` method. What it does is takes the string you use with the method and split it into an array. In the parameters, you can include a string (ex. ",") to force the method to split it at those points. Most of the time you want all the different words in a body of words so you can use " " as the parameters. You can then store the strings in variables. This is very helpful when you want to use different parts of a string for different actions. 
+
+### Example: Given a string of "Hello my name is Mridul.", the `split(" ")` method splits the string into an array, and then the code prints the first item in the array formed. Then I add a comma in the string resulting in "Hello my name is, Mridul." I also add a parameter of "," so the string spits when it reaches the "," not " ".
+````js
+let str = "Hello my name is Mridul.";
+const myArray = str.split(" ");
+alert(myArray[0]);
+````
+Output:
+````
+Hello
+````
+````js
+let str = "Hello my name is, Mridul.";
+const myArray = str.split(",");
+alert(myArray[0]);
+````
+Output:
+````
+Hello my name is
+````
+
+
 ## Class
 
 To write code in a class, you need to define the class and constructor with the correct syntax. Use the `class` keyword and then the name of the class. All the contents of the class must be between `{}`. Each class should have a constructor and inside the constructor, you need to define all the values that need to be initialized for each object made using that constructor. After defining the name of the constructor and parameters, the contents of the constructor must be between `{}`. You must assign the variable name using `self` and `;` as shown in the example below. 
@@ -86,8 +109,27 @@ changer = new Hello("Mridul");
 changer.name = "Not Mridul";
 ````
 
+## Loops
 
+The for loop for JavaScript is identical to the Java one. The parameters and basic buildup are the same as the java for loop but instead of specifying the variable that increases or decreases you can use var. It's best to understand this using an example.
 
+### Example: Using the `split(" ")` method I'd talked about before, now I've implemented a for loop that prints out all the contents of the array created (myArray). 
+
+````js
+let str = "Hello my name is Mridul.";
+const myArray = str.split(" ");
+for(var i = 0; i<myArray.length; i++){
+    alert(myArray[i]);
+}
+````
+Output:
+````
+Hello
+my
+name
+is
+Mridul.
+````
 
 # Syntax and semantics
 
