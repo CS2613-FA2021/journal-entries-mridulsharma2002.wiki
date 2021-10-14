@@ -131,6 +131,65 @@ is
 Mridul.
 ````
 
+## Mathematical Operations
+
+When code contains more than one operation to execute, Javascript uses the PEDMAS acronym.
+### P
+Expressions in between parentheses are evaluated first. 
+### E
+Expressions using exponents are evaluted next.
+### D & M
+Expressions using multiplication and division are evaluated next.
+### A & S
+Expressions using addition and subtraction are evaluated next.
+
+### Example: The first output uses proper order of operations and the second doesn't.
+````js
+var num = 13+2/5;
+alert(num);
+````
+equals 13.4 ✅
+equals 3 ❌
+
+## Strings 
+
+You can `+` with two strings to add them into one. The `+` can also be used for the repetition of a single string when printing it. 
+
+### Example: Two strings `a` and `b` and added to make `c`. 
+````js
+a = 'Hel';
+b = 'lo';
+c = a+b;
+alert(c);
+````
+Output: Hello
+
+### Example: `+` is used to repeat the `c` string 3 times. 
+````js
+c = 'Repeat';
+alert(c + c + c);
+````
+Output: RepeatRepeatRepeat 
+
+## Comments
+Using comments when writing code allows you or any user to understand the logic behind the code. I find it most helpful when taking a break from coding an assignment so when I come back I know where I left off and can read the notes made for the methods I had made. To write comments you must include a `//` before for a single line comment. Use `/**` to start a comment that can extend down to many lines and then use `*/` to stop commenting. Also, you can use the `/**` and `*/` to comment out code to try incremental coding to narrow down where a problem may be occuring.
+
+### Example: A comment about the code.
+````js
+//Assigning numeric value to variable 'num'
+num = 23;
+
+/**
+This 
+is 
+a 
+longer
+comment
+*/
+````
+
+
+
 # Syntax and semantics
 
 # Data Structures and Libraries
