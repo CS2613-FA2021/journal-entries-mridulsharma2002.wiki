@@ -26,26 +26,6 @@ number = 10
 | `finally`| Invalid Syntax (Uses one a Python's keywords) |
 | `num test`| Invalid Syntax (variable name should not that any spaces, use `_`) |
 
-## Expressions
-
-An expression is a combination of values, variables, and operators which the interpreter evaluates.
-### Example: `x` has a value of 4 so 24-x evaluates to 20.  
-````py
-x = 4
-````
-
-````py
-24-x
-````
-
-## Statements
-
-A statement represents an action which the interpreter executes.
-### Example: Creating a variable `y` and assigning it a word, then displaying it using `print()`.
-````py
-y = 'Hello World!
-print(y)
-````
 ## Mathematical Operations
 
 When code contains more than one operation to execute, Python uses the PEDMAS acronym.
