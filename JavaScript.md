@@ -188,15 +188,15 @@ comment
 */
 ````
 
+## Time to run
 
+To find out how long it takes for a method or block of code to run, you must use the following methods:
 
-# Syntax and semantics
-
-# Data Structures and Libraries
-
-# Supported Paradigms
-
-# Under the Hood
+````js
+console.time('Time');
+//insert block of code or method call here 
+console.timeEnd('Time');
+````
 
 # Insight (Final Thoughts)
 
